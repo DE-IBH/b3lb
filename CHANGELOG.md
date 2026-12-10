@@ -1,5 +1,23 @@
 # ChangeLog
 
+## 3.3.4 - 2026-12-10
+
+Changes:
+- bumped python dependencies:
+  - Django: `5.2.9` => `5.2.20`
+  - aoihttp: `3.13.2` => `3.14.5`
+  - boto3: `1.42.11` => `1.44.22`
+  - celery: `5.6.0` => `5.7.0`
+  - django-celery-beat: `2.8.1` => `2.9.0`
+  - django-redis: `6.0.0` => `7.0.0`
+  - intervaltree: `3.1.0` => `3.2.1`
+  - pyjwt: `2.10.1` => `2.14.0`
+  - PyObject: `3.54.5` => `3.58.0`
+  - psycopg: `3.3.2` => `3.3.10`
+  - requests: `2.32.2` => `2.32.5`
+  - uvicorn: `0.38.0` => `0.53.0`
+  - xmltodict: `1.0.2` => `1.1.2`
+
 ## 3.3.3 - 2025-12-17
 
 Fixes:
