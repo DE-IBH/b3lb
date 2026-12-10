@@ -1,5 +1,11 @@
 # ChangeLog
 
+## 3.3.5 - 2026-12-10
+
+Changes:
+- bumped python dependencies:
+  - pyjwt: `2.10.1` => `2.15.1`
+
 ## 3.3.4 - 2026-12-10
 
 Changes:
